@@ -6,7 +6,7 @@ A .NET 10 minimal API adaptation of the classic Spring PetClinic, built as a wor
 ## Architecture
 - **Minimal APIs** — no MVC controllers, endpoint classes with static extension methods
 - **EF Core 10 + PostgreSQL** — docker-compose for DB, EnsureCreated + seed data on startup
-- **Flat POCOs** — no base entity classes, uses `required`, `DateOnly`, collection expressions
+- **Flat sealed POCOs** — no base entity classes, uses `required`, `DateOnly`, collection expressions
 - **FluentValidation** — validators in `Validation/Validators.cs`
 - **Problem Details (RFC 9457)** for error responses
 - **IMemoryCache** on vet queries only

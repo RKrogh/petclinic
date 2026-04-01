@@ -1,1 +1,40 @@
 /* PetClinic custom styles on top of Pico CSS */
+
+.validation-errors {
+    color: var(--pico-del-color);
+    margin-bottom: 1rem;
+}
+
+.validation-errors ul {
+    margin: 0.25rem 0 0 1rem;
+    padding: 0;
+}
+
+table td a {
+    text-decoration: none;
+}
+
+.pet-card {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid var(--pico-muted-border-color);
+    border-radius: var(--pico-border-radius);
+}
+
+.pet-card h4 {
+    margin-bottom: 0.5rem;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.actions a, .actions button {
+    font-size: 0.875rem;
+}
+
+nav a.active {
+    font-weight: bold;
+}
